@@ -100,6 +100,31 @@
   .url{display:block;margin-top:14px;color:var(--muted);font-size:.85rem}
   @media (max-width:860px){.agency-grid{grid-template-columns:1fr;gap:36px}.agency-box{padding:32px 22px}}
 
+
+  .work-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .work-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .2s,transform .2s}
+  .work-card:hover{border-color:rgba(59,155,255,.5);transform:translateY(-4px)}
+  .thumb{aspect-ratio:4/3;overflow:hidden;background:var(--navy-2)}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+  .work-card:hover .thumb img{transform:scale(1.04)}
+  .work-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+  .work-body h3{font-size:1rem;line-height:1.3;margin-bottom:8px}
+  .work-body p{color:var(--muted);font-size:.88rem;margin-bottom:14px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+  .tags span{font-size:.74rem;padding:4px 9px;border-radius:999px;background:rgba(59,155,255,.10);color:#9CCBFF}
+  .view{margin-top:auto;font-size:.85rem;font-weight:600;color:var(--blue)}
+  .intro{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;margin-top:64px}
+  .intro-video{aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+  .intro-video iframe{width:100%;height:100%;border:0;display:block}
+  .intro-h{font-size:1.4rem;line-height:1.25;margin-bottom:18px}
+  .quotes{display:grid;gap:12px;margin-bottom:22px}
+  .quote{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .stars{color:var(--amber);font-size:.85rem;letter-spacing:2px;margin-bottom:6px}
+  .quote blockquote{font-size:.95rem;margin-bottom:6px}
+  .quote figcaption{color:var(--muted);font-size:.8rem}
+  @media (max-width:1000px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:1fr}}
+  @media (max-width:560px){.work-grid{grid-template-columns:1fr}}
+
   footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem}
   footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
@@ -116,6 +141,7 @@
   <div class="wrap">
     <a href="#" class="logo">Joy<span>.</span></a>
     <ul>
+      <li><a href="#work">Work</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#process">Process</a></li>
       <li><a href="#about">About</a></li>
@@ -131,11 +157,82 @@
     <h1>I turn products and ideas into <em>AI videos</em> people stop scrolling for.</h1>
     <p class="lead">I'm Joy, an AI video creator and motion graphics editor from Bangladesh, and the founder of AI Xperts Hub. I make product films, UGC-style ads and reels for e-commerce, jewelry and wellness brands around the world. On Upwork I'm Top Rated, with a 100% Job Success Score and 30+ completed projects.</p>
     <div class="btns">
-      <a class="btn btn-primary" href="#contact">Work with me</a>
+      <a class="btn btn-primary" href="#work">See my work</a>
       <a class="btn btn-ghost" href="https://aixpertshub.com" target="_blank" rel="noopener">Visit AI Xperts Hub</a>
     </div>
   </div>
 </header>
+
+<section id="work">
+  <div class="wrap">
+    <p class="eyebrow">Selected work</p>
+    <h2>Real projects from my Upwork portfolio</h2>
+    <p class="sub">A few of the AI videos, ads and edits I've made. Each one opens my Upwork profile, where you can watch the full videos and read client reviews.</p>
+    <div class="work-grid">
+        <a class="work-card" href="https://www.upwork.com/freelancers/~01b1509daf33d63400" target="_blank" rel="noopener">
+          <div class="thumb"><img src="work/motion-typography-ad.jpg" alt="Motion Typography Ad" loading="lazy" width="640" height="480"></div>
+          <div class="work-body"><h3>Motion Typography Ad</h3><p>A 74-second kinetic typography brand story: script structure, voiceover-synced motion design, mask reveals and custom vector illustrations.</p>
+            <div class="tags"><span>Motion graphics</span><span>Kinetic typography</span><span>Claude</span></div>
+            <span class="view">View on Upwork →</span></div>
+        </a>
+        <a class="work-card" href="https://www.upwork.com/freelancers/~01b1509daf33d63400" target="_blank" rel="noopener">
+          <div class="thumb"><img src="work/cinematic-veo3-ad.jpg" alt="Cinematic AI Ad" loading="lazy" width="640" height="480"></div>
+          <div class="work-body"><h3>Cinematic AI Ad</h3><p>A premium ad made without a shoot. Scenes generated with Veo 3, then cut, color graded and sound designed in Premiere Pro.</p>
+            <div class="tags"><span>Veo 3</span><span>Premiere Pro</span><span>9:16 + 16:9</span></div>
+            <span class="view">View on Upwork →</span></div>
+        </a>
+        <a class="work-card" href="https://www.upwork.com/freelancers/~01b1509daf33d63400" target="_blank" rel="noopener">
+          <div class="thumb"><img src="work/jewelry-ring-3d-ad.jpg" alt="Jewelry Ring Photo to 3D Video Ad" loading="lazy" width="640" height="480"></div>
+          <div class="work-body"><h3>Jewelry Ring Photo to 3D Video Ad</h3><p>One ring photo turned into a 3D product video: 360° rotation, macro sparkle shots, beat-synced cuts and a luxury grade.</p>
+            <div class="tags"><span>Product video</span><span>Jewelry</span><span>9:16 + 1:1</span></div>
+            <span class="view">View on Upwork →</span></div>
+        </a>
+        <a class="work-card" href="https://www.upwork.com/freelancers/~01b1509daf33d63400" target="_blank" rel="noopener">
+          <div class="thumb"><img src="work/before-after-spokesperson.jpg" alt="Before &amp; After: Spokesperson Video" loading="lazy" width="640" height="480"></div>
+          <div class="work-body"><h3>Before &amp; After: Spokesperson Video</h3><p>A raw phone-recorded clip turned into a polished product video with clean cuts, text animation, motion graphics and better audio.</p>
+            <div class="tags"><span>Video editing</span><span>After Effects</span><span>Ads</span></div>
+            <span class="view">View on Upwork →</span></div>
+        </a>
+        <a class="work-card" href="https://www.upwork.com/freelancers/~01b1509daf33d63400" target="_blank" rel="noopener">
+          <div class="thumb"><img src="work/ai-spokesperson-avatar.jpg" alt="AI Spokesperson Avatar" loading="lazy" width="640" height="480"></div>
+          <div class="work-body"><h3>AI Spokesperson Avatar</h3><p>Realistic AI avatar videos built from a script, for branding, onboarding and storytelling.</p>
+            <div class="tags"><span>HeyGen</span><span>Synthesia</span><span>AI avatar</span></div>
+            <span class="view">View on Upwork →</span></div>
+        </a>
+        <a class="work-card" href="https://www.upwork.com/freelancers/~01b1509daf33d63400" target="_blank" rel="noopener">
+          <div class="thumb"><img src="work/ai-avatar-video-edit.jpg" alt="AI Avatar &amp; Video Edit" loading="lazy" width="640" height="480"></div>
+          <div class="work-body"><h3>AI Avatar &amp; Video Edit</h3><p>AI avatars, realistic voiceovers and full video edits with transitions, effects and sound design for YouTube and social.</p>
+            <div class="tags"><span>Premiere Pro</span><span>AI voice</span><span>YouTube</span></div>
+            <span class="view">View on Upwork →</span></div>
+        </a>
+        <a class="work-card" href="https://www.upwork.com/freelancers/~01b1509daf33d63400" target="_blank" rel="noopener">
+          <div class="thumb"><img src="work/ai-youtube-shorts.jpg" alt="AI-Generated YouTube Shorts" loading="lazy" width="640" height="480"></div>
+          <div class="work-body"><h3>AI-Generated YouTube Shorts</h3><p>Pixar-style animated Shorts made from scratch with AI tools, then edited for pacing, sound and retention in Premiere Pro.</p>
+            <div class="tags"><span>Runway</span><span>Flux</span><span>YouTube Shorts</span></div>
+            <span class="view">View on Upwork →</span></div>
+        </a>
+        <a class="work-card" href="https://www.upwork.com/freelancers/~01b1509daf33d63400" target="_blank" rel="noopener">
+          <div class="thumb"><img src="work/ai-influencer-model.jpg" alt="AI Social Media Model" loading="lazy" width="640" height="480"></div>
+          <div class="work-body"><h3>AI Social Media Model</h3><p>Photorealistic AI models for fashion and jewelry visuals, placed in luxury settings and global locations.</p>
+            <div class="tags"><span>Midjourney</span><span>Stable Diffusion</span><span>AI images</span></div>
+            <span class="view">View on Upwork →</span></div>
+        </a>
+    </div>
+    <div class="intro">
+      <div class="intro-video"><iframe src="https://www.youtube-nocookie.com/embed/Scol6a199bc" title="Joy's intro video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <div>
+        <p class="eyebrow">What clients say</p>
+        <h3 class="intro-h">Top Rated on Upwork, 100% Job Success</h3>
+        <div class="quotes">
+        <figure class="quote"><div class="stars">★★★★★</div><blockquote>“Smart, fast, and talented - we highly recommend with 5 stars!”</blockquote><figcaption>Upwork client · 45-second promo video</figcaption></figure>
+        <figure class="quote"><div class="stars">★★★★★</div><blockquote>“Great talent. I&#x27;ll work with again.”</blockquote><figcaption>Upwork client · Dietary supplement video ads</figcaption></figure>
+        <figure class="quote"><div class="stars">★★★★★</div><blockquote>“Joy is a top-tier professional—fast, reliable, and dedicated to perfection.”</blockquote><figcaption>Upwork client · AI video Facebook ads</figcaption></figure>
+        </div>
+        <a class="btn btn-ghost" href="https://www.upwork.com/freelancers/~01b1509daf33d63400" target="_blank" rel="noopener">See all reviews on Upwork</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="services">
   <div class="wrap">
@@ -143,12 +240,12 @@
     <h2>Services</h2>
     <p class="sub">Every project starts from your product and your audience. I pick the right AI tools for the job, then finish it by hand so it looks like your brand, not like a template.</p>
     <div class="grid">
-      <div class="card"><div class="icon">🎬</div><h3>AI product films</h3><p>Cinematic product shots and short brand films made with Veo 3, Kling and Runway, built around your real product photos.</p></div>
-      <div class="card"><div class="icon">📱</div><h3>UGC-style ads</h3><p>Short, native-feeling ads for TikTok, Instagram Reels and YouTube Shorts, with hooks written to stop the scroll.</p></div>
-      <div class="card"><div class="icon">✨</div><h3>Motion graphics</h3><p>Reels, explainers and animated posts edited in After Effects and Premiere Pro, or generated with Python and ffmpeg when speed matters.</p></div>
-      <div class="card"><div class="icon">💍</div><h3>Jewelry &amp; product content</h3><p>Ongoing social content for jewelry and lifestyle brands: posts, captions and video, planned around launches and seasons.</p></div>
-      <div class="card"><div class="icon">🧠</div><h3>Prompt engineering</h3><p>Reusable prompt systems for video, image and voice tools, so your team gets consistent results every time.</p></div>
-      <div class="card"><div class="icon">⚙️</div><h3>Claude &amp; AI workflows</h3><p>Content pipelines where Claude handles scripting, planning and repetitive steps, so more time goes into the creative work.</p></div>
+      <div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div><h3>AI product films</h3><p>Cinematic product shots and short brand films made with Veo 3, Kling and Runway, built around your real product photos.</p></div>
+      <div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18h2"/></svg></div><h3>UGC-style ads</h3><p>Short, native-feeling ads for TikTok, Instagram Reels and YouTube Shorts, with hooks written to stop the scroll.</p></div>
+      <div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div><h3>Motion graphics</h3><p>Reels, explainers and animated posts edited in After Effects and Premiere Pro, or generated with Python and ffmpeg when speed matters.</p></div>
+      <div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="6"/><path d="M9 4h6l-3 4z"/></svg></div><h3>Jewelry &amp; product content</h3><p>Ongoing social content for jewelry and lifestyle brands: posts, captions and video, planned around launches and seasons.</p></div>
+      <div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15l3 3-3 3"/></svg></div><h3>Prompt engineering</h3><p>Reusable prompt systems for video, image and voice tools, so your team gets consistent results every time.</p></div>
+      <div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div><h3>Claude &amp; AI workflows</h3><p>Content pipelines where Claude handles scripting, planning and repetitive steps, so more time goes into the creative work.</p></div>
     </div>
   </div>
 </section>
