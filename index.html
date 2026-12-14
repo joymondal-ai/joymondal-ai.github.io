@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joy Mondal · AI Video &amp; Motion Graphics</title>
+<meta name="description" content="Joy Mondal, AI video creator, motion graphics editor and founder of AI Xperts Hub. AI product films, UGC-style ads, reels and Claude-powered content workflows for e-commerce, jewelry and wellness brands.">
+<meta property="og:title" content="Joy Mondal · AI Video & Motion Graphics">
+<meta property="og:description" content="AI product films, UGC-style ads, reels and motion graphics for e-commerce, jewelry and wellness brands.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joymondal-ai.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0A1428; --navy-2:#101D38; --card:#13213F; --line:rgba(238,242,248,.09);
+    --blue:#3B9BFF; --amber:#F5A524; --text:#EEF2F8; --muted:#9AA7BD;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--navy);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  nav{position:sticky;top:0;z-index:10;background:rgba(10,20,40,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;letter-spacing:-.02em}
+  .logo span{color:var(--blue)}
+  nav ul{display:flex;gap:28px;list-style:none;font-size:.92rem;color:var(--muted)}
+  nav ul a:hover{color:var(--text)}
+
+  .hero{padding:110px 0 90px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-40% -20% auto auto;width:720px;height:720px;
+    background:radial-gradient(circle,rgba(59,155,255,.22),transparent 62%);pointer-events:none}
+  .chip{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--amber);border:1px solid rgba(245,165,36,.35);padding:6px 12px;border-radius:999px;margin-bottom:26px}
+  h1{font-size:clamp(2.3rem,5.6vw,4rem);line-height:1.08;letter-spacing:-.035em;font-weight:800;max-width:820px}
+  h1 em{font-style:normal;color:var(--blue)}
+  .lead{font-size:1.15rem;color:var(--muted);max-width:620px;margin:24px 0 36px}
+  .btns{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{padding:14px 24px;border-radius:12px;font-weight:600;font-size:.95rem;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--blue);color:#06101F}
+  .btn-ghost{border:1px solid var(--line);background:var(--navy-2)}
+
+  section{padding:80px 0;border-top:1px solid var(--line)}
+  .eyebrow{color:var(--blue);font-weight:600;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+  h2{font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.025em;margin-bottom:14px}
+  .sub{color:var(--muted);max-width:620px;margin-bottom:44px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;transition:border-color .2s,transform .2s}
+  .card:hover{border-color:rgba(59,155,255,.45);transform:translateY(-3px)}
+  .icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(59,155,255,.12);color:var(--blue);font-size:1.25rem;margin-bottom:18px}
+  .card h3{font-size:1.08rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.94rem}
+
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:s}
+  .step{padding:26px;border-left:2px solid var(--blue);background:linear-gradient(90deg,rgba(59,155,255,.07),transparent)}
+  .step::before{counter-increment:s;content:"0" counter(s);display:block;color:var(--amber);font-weight:800;margin-bottom:6px}
+  .step h3{font-size:1.02rem;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:.92rem}
+
+  .tools{display:flex;flex-wrap:wrap;gap:10px}
+  .tools span{padding:9px 16px;border-radius:999px;background:var(--navy-2);border:1px solid var(--line);font-size:.9rem}
+
+  .about{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+  .about p{color:var(--muted);margin-bottom:16px}
+  .facts{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+  .facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.94rem}
+  .facts div:last-child{border-bottom:0}
+  .facts dt{color:var(--muted)}
+
+  .cta{text-align:center;padding:96px 0}
+  .cta .sub{margin:0 auto 34px}
+  .links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .links a{padding:10px 18px;border:1px solid var(--line);border-radius:10px;font-size:.92rem;color:var(--muted)}
+  .links a:hover{color:var(--text);border-color:var(--blue)}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  @media (max-width:760px){
+    nav ul{display:none}
+    .about{grid-template-columns:1fr}
+    .hero{padding:80px 0 64px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">Joy<span>.</span></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="chip">AI Video · Motion Graphics · Ads</span>
+    <h1>I turn products and ideas into <em>AI videos</em> people stop scrolling for.</h1>
+    <p class="lead">I'm Joy, an AI video creator and motion graphics editor from Bangladesh, and the founder of AI Xperts Hub. I make product films, UGC-style ads and reels for e-commerce, jewelry and wellness brands around the world.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="#contact">Work with me</a>
+      <a class="btn btn-ghost" href="https://aixpertshub.com" target="_blank" rel="noopener">Visit AI Xperts Hub</a>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">What I do</p>
+    <h2>Services</h2>
+    <p class="sub">Every project starts from your product and your audience. I pick the right AI tools for the job, then finish it by hand so it looks like your brand, not like a template.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">🎬</div><h3>AI product films</h3><p>Cinematic product shots and short brand films made with Veo 3, Kling and Runway, built around your real product photos.</p></div>
+      <div class="card"><div class="icon">📱</div><h3>UGC-style ads</h3><p>Short, native-feeling ads for TikTok, Instagram Reels and YouTube Shorts, with hooks written to stop the scroll.</p></div>
+      <div class="card"><div class="icon">✨</div><h3>Motion graphics</h3><p>Reels, explainers and animated posts edited in After Effects and Premiere Pro, or generated with Python and ffmpeg when speed matters.</p></div>
+      <div class="card"><div class="icon">💍</div><h3>Jewelry &amp; product content</h3><p>Ongoing social content for jewelry and lifestyle brands: posts, captions and video, planned around launches and seasons.</p></div>
+      <div class="card"><div class="icon">🧠</div><h3>Prompt engineering</h3><p>Reusable prompt systems for video, image and voice tools, so your team gets consistent results every time.</p></div>
+      <div class="card"><div class="icon">⚙️</div><h3>Claude &amp; AI workflows</h3><p>Content pipelines where Claude handles scripting, planning and repetitive steps, so more time goes into the creative work.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <p class="eyebrow">How I work</p>
+    <h2>From brief to final cut</h2>
+    <p class="sub">A simple process that keeps you in control at every step.</p>
+    <div class="steps">
+      <div class="step"><h3>Brief</h3><p>You share the product, the goal and where the video will run. I ask the questions that matter.</p></div>
+      <div class="step"><h3>Concept &amp; script</h3><p>I write the hook, the shot list and the prompts, and you approve the direction before anything is generated.</p></div>
+      <div class="step"><h3>Generate &amp; edit</h3><p>I generate the shots, then edit, color, add motion graphics, music and voice.</p></div>
+      <div class="step"><h3>Deliver</h3><p>You get every format you need: vertical, square and widescreen, ready to post.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <p class="eyebrow">Toolkit</p>
+    <h2>Tools I use every day</h2>
+    <p class="sub">I keep up with new AI tools and choose whatever gives the best result for each project.</p>
+    <div class="tools">
+      <span>Veo 3</span><span>Kling</span><span>Runway</span><span>HeyGen</span><span>ElevenLabs</span><span>Midjourney</span><span>ChatGPT</span><span>Claude</span><span>After Effects</span><span>Premiere Pro</span><span>Python</span><span>ffmpeg</span><span>HTML / CSS / JS</span>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <p class="eyebrow">About me</p>
+      <h2>Hi, I'm Joy</h2>
+      <p>I started out in graphic design and video editing, and over the last few years I moved fully into AI video and content creation. Today I run AI Xperts Hub, my own studio for AI content, video editing with motion graphics, social media growth and AI automation.</p>
+      <p>I work with international brands, mostly in e-commerce, jewelry and wellness. I care about two things: content that actually looks premium, and delivering on time.</p>
+      <p>I also make AI and tech content in Bangla for my own audience, because I enjoy teaching what I learn.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Based in</dt><dd>Khulna, Bangladesh</dd></div>
+      <div><dt>Studio</dt><dd>AI Xperts Hub</dd></div>
+      <div><dt>Focus</dt><dd>AI video, motion graphics, ads</dd></div>
+      <div><dt>Clients</dt><dd>E-commerce, jewelry, wellness</dd></div>
+      <div><dt>Languages</dt><dd>English, Bangla</dd></div>
+      <div><dt>Available for</dt><dd>Freelance &amp; remote roles</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="contact" class="cta">
+  <div class="wrap">
+    <p class="eyebrow">Let's work together</p>
+    <h2>Have a product that needs a video?</h2>
+    <p class="sub">Tell me about your brand and what you want to make. I'll reply with ideas and a clear plan.</p>
+    <a class="btn btn-primary" href="https://aixpertshub.com" target="_blank" rel="noopener">Start a project</a>
+    <div class="links">
+      <a href="https://www.fiverr.com/jwithai" target="_blank" rel="noopener">Fiverr</a>
+      <a href="https://x.com/joy_9790" target="_blank" rel="noopener">X / Twitter</a>
+      <a href="https://www.instagram.com/joy_the_g/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://github.com/joymondal-ai" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Joy Mondal · AI Xperts Hub</span>
+    <span>Made in Khulna, Bangladesh</span>
+  </div>
+</footer>
+
+</body>
+</html>
