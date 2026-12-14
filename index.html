@@ -78,6 +78,28 @@
   .links a{padding:10px 18px;border:1px solid var(--line);border-radius:10px;font-size:.92rem;color:var(--muted)}
   .links a:hover{color:var(--text);border-color:var(--blue)}
 
+
+  .agency{background:linear-gradient(180deg,var(--navy) 0%,#0C1A34 100%)}
+  .agency-box{position:relative;border-radius:24px;padding:56px;background:linear-gradient(135deg,#112448 0%,#0D1B36 60%,#0A1428 100%);
+    border:1px solid rgba(59,155,255,.28);box-shadow:0 30px 80px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(238,242,248,.06);overflow:hidden}
+  .agency-box::after{content:"";position:absolute;right:-160px;top:-160px;width:460px;height:460px;border-radius:50%;
+    background:radial-gradient(circle,rgba(59,155,255,.20),transparent 65%);pointer-events:none}
+  .agency-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .brand{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+  .mark{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:1.05rem;letter-spacing:-.02em;
+    color:#06101F;background:linear-gradient(135deg,#6BB6FF,var(--blue))}
+  .brand b{display:block;font-size:1.15rem;letter-spacing:-.01em}
+  .brand small{color:var(--muted);font-size:.85rem}
+  .agency h2{margin-bottom:16px}
+  .agency p.desc{color:var(--muted);margin-bottom:30px;max-width:460px}
+  .svc{list-style:none;display:grid;gap:12px}
+  .svc li{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;border-radius:14px;background:rgba(10,20,40,.55);border:1px solid var(--line)}
+  .svc li span{flex:none;width:8px;height:8px;margin-top:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px rgba(59,155,255,.15)}
+  .svc li b{display:block;font-size:.98rem;margin-bottom:2px}
+  .svc li em{font-style:normal;color:var(--muted);font-size:.9rem}
+  .url{display:block;margin-top:14px;color:var(--muted);font-size:.85rem}
+  @media (max-width:860px){.agency-grid{grid-template-columns:1fr;gap:36px}.agency-box{padding:32px 22px}}
+
   footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem}
   footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
@@ -97,6 +119,7 @@
       <li><a href="#services">Services</a></li>
       <li><a href="#process">Process</a></li>
       <li><a href="#about">About</a></li>
+      <li><a href="#agency">Agency</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -173,6 +196,29 @@
       <div><dt>Upwork</dt><dd>Top Rated · 100% Job Success</dd></div>
       <div><dt>Available for</dt><dd>Freelance &amp; remote roles</dd></div>
     </dl>
+  </div>
+</section>
+
+<section id="agency" class="agency">
+  <div class="wrap">
+    <div class="agency-box">
+      <div class="agency-grid">
+        <div>
+          <div class="brand"><div class="mark">AX</div><div><b>AI Xperts Hub</b><small>My AI content &amp; video studio</small></div></div>
+          <p class="eyebrow">My agency</p>
+          <h2>Bigger projects run through AI Xperts Hub</h2>
+          <p class="desc">I founded AI Xperts Hub to give brands one place for AI-powered content: from the first idea and script to finished videos, social posts and the workflows that keep them coming every week.</p>
+          <a class="btn btn-primary" href="https://aixpertshub.com" target="_blank" rel="noopener">Visit AI Xperts Hub →</a>
+          <span class="url">aixpertshub.com</span>
+        </div>
+        <ul class="svc">
+          <li><span></span><div><b>AI content creation</b><em>AI videos, product films, UGC-style ads and visuals for your brand</em></div></li>
+          <li><span></span><div><b>Video editing &amp; motion graphics</b><em>Polished edits, animated reels and explainers, ready for every platform</em></div></li>
+          <li><span></span><div><b>Social media management &amp; growth</b><em>Consistent posting and content plans that grow your audience</em></div></li>
+          <li><span></span><div><b>AI automation</b><em>Workflows that save your team time on repetitive content work</em></div></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
